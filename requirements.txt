@@ -1,0 +1,17 @@
+# DealSense AI - Dependencies
+# Google Agent Development Kit (ADK)
+google-adk>=0.1.0
+
+# Google Generative AI (for Gemini models)
+google-generativeai>=0.5.0
+
+# Async utilities
+aiohttp>=3.9.0
+
+# Data handling
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Optional: For enhanced document parsing
+# pypdf>=4.0.0
+# python-docx>=1.0.0
